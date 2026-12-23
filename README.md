@@ -39,6 +39,25 @@ candidatos a materia oscura estables por una simetría Z₂.
 | `run_sarah_Scotogenic.nb` | Notebook de Mathematica que corre SARAH |
 | `Scotogenic-EWSB.pdf` | Documento generado por SARAH con las ecuaciones del modelo |
 
+## Créditos y código de terceros
+
+Este repositorio reúne trabajo propio de la tesis con código y programas de otras personas. Lo que
+consta en los archivos:
+
+| Archivo o carpeta | Autoría o procedencia |
+| --- | --- |
+| `Tools/SARAH/ScotoMod.m` | V. De Romeri, J. Nava, M. Puerta, A. Vicente, G. Ardila, A. Florez y O. Zapata; primera implementación de G. Ardila (7-jul-2023) |
+| `Tools/MadGraph/parser.py` | Cristian Rodríguez, Andrés Florez, Oscar Zapata y Gustavo Ardila; usa [xSLHA](https://github.com/fstaub/xSLHA), de Florian Staub |
+| `Tools/MadGraph/Cross_Sections_Scalars.py`, `Plots_paper_Scalars.py` | Sin autor indicado en el archivo; dependen de `parser.py` y de rutas de otro usuario del grupo |
+| `Tools/FeynRules/ScotoMod` | Modelo de FeynRules basado en el del doblete inerte; `GaugeGroup.fr` y `SMParts.fr` se conservan sin cambios |
+| `Tools/FeynRules/ScotoMod/*/ScotoMod_UFO` | Generado por FeynRules; incluye archivos de Claude Duhr y Olivier Mattelaer |
+| `Tools/SPheno/SPheno-4.0.5.zip` | Copia de SPheno, de sus autores |
+| `Tools/micrOMEGAs` | Plantillas y archivos de micrOMEGAs y CalcHEP, de sus autores, adaptados al modelo |
+| `Tools/Python/LZ.csv` | Límites de detección directa del experimento LZ |
+
+**Licencia:** el repositorio no tiene una licencia general, porque incluye código de terceros. Para
+reutilizar un archivo, consulta a sus autores o la licencia del programa del que procede.
+
 ## Limitaciones
 
 - Es un repositorio de investigación académica: guarda los insumos y resultados del trabajo,
