@@ -2,6 +2,8 @@
 
 [Español](README.md) · **English** · [Summary on the portfolio](https://johangb.github.io/en/#investigacion)
 
+[![The story of the project: what it is, how it works and where it got to](docs/historia.en.png)](https://johangb.github.io/en/#investigacion)
+
 Undergraduate Physics thesis (Universidad de los Andes). It studies the dark matter
 phenomenology of the scotogenic model, which explains neutrino masses at one loop and
 provides dark matter candidates kept stable by a Z₂ symmetry.
