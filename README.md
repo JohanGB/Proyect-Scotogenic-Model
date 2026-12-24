@@ -2,6 +2,8 @@
 
 **Español** · [English](README.en.md) · [Resumen en el portafolio](https://johangb.github.io/#investigacion)
 
+[![La historia del proyecto: qué es, cómo funciona y a qué se llegó](docs/historia.png)](https://johangb.github.io/#investigacion)
+
 Tesis de pregrado en Física (Universidad de los Andes). Estudia la fenomenología de materia
 oscura del modelo escotogénico, que explica la masa de los neutrinos a un lazo y ofrece
 candidatos a materia oscura estables por una simetría Z₂.
